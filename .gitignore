@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Data
+data/cache/
+data/runs/
+
+# IDE
+.vscode/
+.idea/
+.cursor/mcp*
+.DS_Store

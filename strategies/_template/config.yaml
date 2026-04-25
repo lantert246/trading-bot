@@ -1,0 +1,4 @@
+name: template
+description: "새 전략 템플릿"
+params:
+  example_param: 10

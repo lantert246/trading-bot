@@ -1,0 +1,12 @@
+name: double_bb
+description: "더캔이지추격깨 전략 - 7개 근거 점수제"
+params:
+  bb1_period: 20
+  bb1_std: 2.0
+  bb2_period: 4
+  bb2_std: 4.0
+  ma_period: 20
+  ma_lookback: 5
+  min_score: 4
+  support_lookback: 50
+  support_tolerance: 0.005
